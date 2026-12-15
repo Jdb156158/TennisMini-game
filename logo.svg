@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 506 252">
+ <defs>
+  <linearGradient id="ice" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".59" stop-color="#fff"/><stop offset="1" stop-color="#b8edff"/></linearGradient>
+  <linearGradient id="lime" x2="0" y2="1"><stop stop-color="#fdff9b"/><stop offset=".38" stop-color="#e9ff30"/><stop offset="1" stop-color="#abf808"/></linearGradient>
+  <radialGradient id="ball" cx=".35" cy=".26" r=".76"><stop stop-color="#ffff97"/><stop offset=".62" stop-color="#f4ff28"/><stop offset="1" stop-color="#abd511"/></radialGradient>
+  <path id="spin" fill-rule="evenodd" d="M94 12H31Q9 12 9 32V51Q9 64 26 66L59 70V81H7V104H69Q92 104 92 84V65Q92 50 74 48L40 44V35H94ZM102 12H166Q188 12 188 33V58Q188 80 164 80H135V104H102ZM135 36V57H152Q157 57 157 51V41Q157 36 152 36ZM196 12H229V104H196ZM238 12H271L299 57V12H330V104H298L269 59V104H238Z"/>
+  <path id="club" fill-rule="evenodd" d="M94 115H35Q6 115 6 141V184Q6 212 35 212H94V184H46Q40 184 40 178V149Q40 142 47 142H94ZM102 115H136V184H181V212H102ZM188 115H222V179Q222 186 228 186H241Q248 186 248 179V115H282V185Q282 212 256 212H214Q188 212 188 185ZM292 115H364Q388 115 388 137V148Q388 158 374 163Q390 166 390 180V191Q390 212 367 212H292ZM325 138V153H350Q356 153 356 145Q356 138 350 138ZM325 174V190H350Q357 190 357 182Q357 174 350 174Z"/>
+  <g id="both"><use xlink:href="#spin"/><use xlink:href="#club"/></g>
+  <clipPath id="arc"><circle r="41"/></clipPath>
+  <path id="flash" d="M0 -18L4 -5L16 0L4 4L0 18L-4 4L-16 0L-4 -5Z"/>
+ </defs>
+ <g transform="translate(84 19) rotate(-4 190 112) skewX(-14)" stroke-linejoin="round">
+  <path fill="#101e49" d="M49 36L-51 43L41 59L-42 73L45 81L6 123L-39 130L34 153L-34 183L61 179L55 222L295 239L337 218L425 207L361 197L372 125L425 101L323 100Z" stroke="#101e49" stroke-width="8"/>
+  <path d="M60 30L-56 35L39 48L-31 63L55 61ZM47 122L-45 133L35 142L-19 156L44 151" fill="#43eaff"/>
+  <use xlink:href="#both" y="12" fill="#071331" stroke="#071331" stroke-width="19"/>
+  <use xlink:href="#both" y="7" fill="#116de5" stroke="#116de5" stroke-width="12"/>
+  <use xlink:href="#both" fill="#101e49" stroke="#101e49" stroke-width="13"/>
+  <use xlink:href="#spin" fill="url(#ice)"/>
+  <use xlink:href="#club" fill="url(#lime)"/>
+  <path fill="#fff" d="M157 116H94L101 120H158ZM186 115H221V119H188ZM311 115H362L373 119H312Z"/>
+ </g>
+ <path d="M284 139Q426 123 463 70Q491 31 412 43Q477 28 477 58Q481 106 312 145Z" fill="#ff541e" stroke="#101e49" stroke-width="6"/>
+ <path d="M291 132Q436 111 463 57L459 74Q422 125 291 132" fill="#ffab10"/>
+ <g transform="translate(428,67) rotate(-27)">
+  <circle r="45" fill="url(#ball)" stroke="#111d45" stroke-width="8"/>
+  <g clip-path="url(#arc)" fill="none" stroke="#182651" stroke-width="6"><circle cx="-54" cy="-21" r="45"/><circle cx="54" cy="21" r="45"/></g>
+  <path d="M-17-31Q0-42 20-30" fill="none" stroke="white" stroke-width="5" stroke-linecap="round"/>
+ </g>
+ <g fill="white"><use xlink:href="#flash" x="147" y="27"/><use xlink:href="#flash" transform="translate(44 200) scale(.79)"/><use xlink:href="#flash" transform="translate(476 23) scale(.88)"/></g>
+</svg>
